@@ -81,7 +81,7 @@
     "pinia-plugin-persistedstate": "^4.7.1",
     "plyr": "^3.8.4",
     "sortablejs": "^1.15.7",
-    "ws": "^8.21.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@electron-toolkit/preload": "^3.0.1",
